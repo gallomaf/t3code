@@ -327,7 +327,7 @@
   "e7a5f92008d567ce": "Inserisci l'URL del server.",
   "aa8cc502f57e502a": "Inserisci un URL http:// o https://.",
   "a94333217d0fcbd4": "Inserisci l'ID client che hai registrato.",
-  "91472d01d2cbe260": "Inserisci di nuovo il segreto client. Rimane nell’ambiente in cui è salvato.",
+  "91472d01d2cbe260": "Inserisci di nuovo il client secret. Rimane nell’ambiente in cui è salvato.",
   "77ce0bd6f40f4c08": "Assegna un nome senza spazi.",
   "ea8581ebb8f9741b": "Questo nome è già usato sopra.",
   "053e2daa6d09b84c": "Inserisci un valore oppure rimuovilo.",
@@ -512,7 +512,7 @@
   "e2e8254c030c566c": "Nascosto all’agente",
   "8e204ff0a93b163a": "Tenuto fuori dalla chat, in un file privato che i comandi di questo agente possono leggere per 24 ore",
   "a378af4be3c2c500": "Tenuto fuori dalla chat, in file privati che i comandi di questo agente possono leggere per 24 ore",
-  "a5d0450a81e31cfa": "Incolla il segreto",
+  "a5d0450a81e31cfa": "Incolla il secret",
   "5b9acf8a434c232e": "Salvato in modo sicuro e mantenuto privato",
   "383ec0d25615ca90": ["Usa un riferimento 1Password come ", ["example"], "."],
   "6e0ac92f285866e9": ["Non disponibile su questo server: ", ["hint"]],
@@ -895,8 +895,8 @@
       "count",
       "plural",
       {
-        "one": ["Richiesto ", ["count"], " segreto"],
-        "other": ["Richiesti ", ["count"], " segreti"]
+        "one": ["Richiesto ", ["count"], " secret"],
+        "other": ["Richiesti ", ["count"], " secret"]
       }
     ]
   ],
@@ -905,8 +905,8 @@
       "count",
       "plural",
       {
-        "one": ["Tentativo di richiedere ", ["count"], " segreto"],
-        "other": ["Tentativo di richiedere ", ["count"], " segreti"]
+        "one": ["Tentativo di richiedere ", ["count"], " secret"],
+        "other": ["Tentativo di richiedere ", ["count"], " secret"]
       }
     ]
   ],
@@ -3517,7 +3517,7 @@
     ]
   ],
   "12ebc88b678d7a97": "Non è ancora possibile sfogliare le issue per questo host.",
-  "bee6095ec0820dd2": "Non connesso. Aggiungi la tua chiave API personale per elencare le relative issue.",
+  "bee6095ec0820dd2": "Non connesso. Aggiungi la tua API Key personale per elencare le relative issue.",
   "6c9e9697e0097edd": "Non connesso. Aggiungi il tuo token API per elencare le relative issue.",
   "15054a99a0bf2e22": "La credenziale salvata è stata rifiutata.",
   "d1b3f4aa69283c36": [
@@ -4705,12 +4705,12 @@
       "status",
       "select",
       {
-        "inProgress": "Richiesta di un segreto",
-        "completed": "Richiesto un segreto",
-        "failed": "Impossibile richiedere un segreto",
-        "declined": "Rifiutata la richiesta di un segreto",
-        "stopped": "Interrotta la richiesta di un segreto",
-        "other": "Richiesta di un segreto"
+        "inProgress": "Richiesta di un secret",
+        "completed": "Richiesto un secret",
+        "failed": "Impossibile richiedere un secret",
+        "declined": "Rifiutata la richiesta di un secret",
+        "stopped": "Interrotta la richiesta di un secret",
+        "other": "Richiesta di un secret"
       }
     ]
   ],
@@ -6043,7 +6043,7 @@
   "d68199399de71451": "Elenca le attività pianificate",
   "40c8e225eed10ca7": "Aggiorna un'attività pianificata",
   "0e50139ae52e8574": "Elimina un'attività pianificata",
-  "426e688beafeafb5": "Richiedi un segreto",
+  "426e688beafeafb5": "Richiedi un secret",
   "65c6ae1b8c479bd9": "Crea thread T3",
   "0bf893cf81f4d690": "Avvia un thread T3",
   "991645bf3b64de7e": "Elenca i thread T3",
@@ -6421,9 +6421,9 @@
   "36831bc0db6942ef": "Raggruppa per percorso del repository",
   "8d8e2265dc1a2795": "Mantieni separati",
   "9540ac14fc2ed0ee": "Personalizzato (compatibile OpenAI)",
-  "74b268ebb7cc202f": "Questo segreto è stato salvato per il vecchio URL. Scegline un altro oppure rimuovi il generatore e aggiungilo di nuovo.",
+  "74b268ebb7cc202f": "Questo secret è stato salvato per il vecchio URL. Scegline un altro oppure rimuovi il generatore e aggiungilo di nuovo.",
   "a4ac071959ee3a5d": "Inserisci un indirizzo che inizi con http:// o https://.",
-  "1793f7e5eb11a599": "Inserisci la chiave API.",
+  "1793f7e5eb11a599": "Inserisci l’API Key.",
   "91a95e69a4d05127": "La chiave salvata non viene inviata a un nuovo URL. Se il nuovo URL la richiede, inseriscila di nuovo.",
   "2440f2872d96a896": "Questo generatore di testo non esiste più.",
   "ad2f325760285323": [
@@ -9721,7 +9721,7 @@
   "7cb779231e4f820f": "Abbinamento con questo ambiente",
   "99858026f977832b": "Convalida del link di abbinamento e preparazione della sessione in corso.",
   "fc03a0237e29235f": "Abbina con questo ambiente",
-  "4135d4b702fde4fb": "Incolla un token monouso o un segreto di abbinamento",
+  "4135d4b702fde4fb": "Incolla un token monouso o un secret di abbinamento",
   "e9e3ed9c04e0efe7": "Abbinamento...",
   "05327c6d878240e2": "Questo token di abbinamento monouso è già stato inviato. Richiedi un nuovo link di abbinamento.",
   "82a09ed05494de55": "Connessione a questo backend.",
@@ -9756,7 +9756,7 @@
   "27418c5d14b935cf": "Usa lettere, cifre e trattini bassi. Inizia con una lettera o un trattino basso.",
   "706af922fb7e59d9": "Questo messaggio contiene già una chiave con questo nome.",
   "cabc718fa1a5c436": "Valore",
-  "34aabf4a37fed1e5": "Aggiungi un segreto",
+  "34aabf4a37fed1e5": "Aggiungi un secret",
   "4ece402ab42212cd": [["seconds"], "s"],
   "8e4c1631604e90ae": [["minutes"], "m ", ["seconds"], "s"],
   "bd43ef78050fc7b2": [["hours"], "h ", ["minutes"], "m"],
@@ -9983,12 +9983,12 @@
   "a13e3bbafd7c8946": "Allega file",
   "0ebf9046d78c81e0": "Allega file o una cartella",
   "6b9a9acebe42c1e4": "Allega",
-  "e5c66582b2bd9e12": "Allega file o un segreto",
+  "e5c66582b2bd9e12": "Allega file o un secret",
   "3e04fb123bbf31b4": "Impossibile salvare localmente l'allegato bozza; potrebbe andare perso cambiando vista.",
   "81709882b9996586": "Allega file",
   "5f1018e6ac1d0b37": "File…",
   "5170ee5a3814cc69": "Cartella…",
-  "faa1b39d65f7cb62": "Segreto…",
+  "faa1b39d65f7cb62": "Secret…",
   "7f8baa751c911108": "Dettagli avviso",
   "40a8b4e2270637a2": ["Mostra titolo completo: ", ["title"]],
   "2deeb2e7526036bb": "Mostra dettagli titolo",
@@ -16270,7 +16270,7 @@
   "b2d8f33a1225dbf3": ["JSON degli header write-only di ", ["provider"]],
   "670bbbd596a4be8f": ["JSON degli header write-only, es. ", ["example"]],
   "357990deea2bcf58": "Provider di agenti",
-  "615119bd425385a3": "Configura il routing non segreto. Gli header sono write-only.",
+  "615119bd425385a3": "Configura il routing non riservato. Gli header sono write-only.",
   "ab5a2a5731282a75": "Disabilita",
   "6a2ffa44596f88ca": "Personale",
   "dafa1c0cae067d9b": "Inserisci un ID.",
@@ -16327,7 +16327,7 @@
   "169e08ba80f5ac2b": "In questa sessione puoi vedere i provider, ma non modificarne le impostazioni.",
   "20fb9b2fa519d081": "Già aggiunto",
   "f2d17df44c89ca5c": [["provider"], " non è installato. Puoi installarlo quando accedi."],
-  "6f09460a39aa7994": "I dettagli usano un segreto di un altro ambiente. Aggiungi qui il provider separatamente.",
+  "6f09460a39aa7994": "I dettagli usano un secret di un altro ambiente. Aggiungi qui il provider separatamente.",
   "bdd4f321d5e8a584": "L'aggiornamento delle impostazioni non è riuscito.",
   "d6cd96276e3373fc": "Le impostazioni salvate verranno rimosse, compreso l’eventuale comando personalizzato.",
   "2d27e987622232bd": ["Rimuovere il provider ", ["provider"], "?"],
@@ -16440,12 +16440,12 @@
   "8945d4f46f6f548f": "Ripristina visualizzazione impegno predefinita",
   "ed11c79aa6b8865d": "Visualizzazione impegno",
   "09e3374ce6e149d0": "Parola (predefinito)",
-  "45b09710cf223ed7": "Nascondi sullo schermo le email, gli indirizzi IP e le chiavi API rilevati. Alcuni dettagli possono restare visibili. Il testo inviato o copiato resta invariato.",
+  "45b09710cf223ed7": "Nascondi sullo schermo le email, gli indirizzi IP e le API Key rilevati. Alcuni dettagli possono restare visibili. Il testo inviato o copiato resta invariato.",
   "6ecda732248a7210": "Quando chiudi la finestra, T3 Code rimane attivo nell’area di notifica e gli agenti e le connessioni remote continuano a funzionare. Usa l’icona nell’area di notifica per riaprire l’app o uscire. Se il desktop non ha un’area di notifica, chiudendo la finestra esci da T3 Code.",
   "b39959839820cb3f": "Formatta formule matematiche LaTeX, come $x^2$ o \\[x^2\\], nei messaggi e nelle anteprime Markdown. Il compositore mantiene modificabile il sorgente TeX.",
   "fbf55f7b88a7ed01": "Ripristina rendering matematico predefinito",
   "a81738c75c1f0847": "Modalità trasmissione",
-  "2b918a120ee107fa": "streaming condivisione schermo privacy segreti",
+  "2b918a120ee107fa": "streaming condivisione schermo privacy secret",
   "742e09370bcf1022": "Rendering formule matematiche",
   "d63c0bde4186681f": "Imposta la velocità di apertura e chiusura dei pannelli.",
   "a7bf434e6b31c8fd": "Durata animazione pannelli",
@@ -16884,15 +16884,15 @@
   "73076e4b1abe7154": "Modello OpenRouter",
   "3dd684fce2f7fd48": "Cerca modelli di trascrizione",
   "d6a83a50104ff552": "Impossibile salvare questa modifica. Controlla la connessione e riprova.",
-  "e1a304bf7c2b8eb1": "Chiave API",
+  "e1a304bf7c2b8eb1": "API Key",
   "617b6ba3157b9a24": "Progetto Google Cloud",
   "584afe8e711a8224": "Regione Google Cloud",
   "9c7ffc65bc6812e1": "Origine dell’agente",
   "2497bdefc05504a8": "ID agente",
-  "4c5ece9751576cc4": ["Chiave API ", ["company"]],
-  "0dc44541671c825b": ["Riferimento chiave API ", ["company"]],
-  "3bb51add3e84fb82": "Inserisci la chiave API",
-  "715783d9968a9d2d": "Inserisci una chiave API, non un URL o un riferimento a un secret.",
+  "4c5ece9751576cc4": ["API Key ", ["company"]],
+  "0dc44541671c825b": ["Riferimento all’API Key ", ["company"]],
+  "3bb51add3e84fb82": "Inserisci l’API Key",
+  "715783d9968a9d2d": "Inserisci un’API Key, non un URL o un riferimento a un secret.",
   "8edea18701ee8b41": "L'aggiornamento della chiave mantiene attiva la dettatura.",
   "92c8d5032c9246f6": "Lascia vuoto per mantenere la chiave salvata.",
   "822380c2ff0a8309": ["Rimuovere la chiave ", ["company"], "?"],
@@ -16908,7 +16908,7 @@
   "636c62695431ec29": [
     "Chiunque abbia accesso alla dettatura su ",
     ["environment"],
-    " può usare questa chiave API."
+    " può usare questa API Key."
   ],
   "7f4aa5f6eee7e85e": "Salva e attiva",
   "55ae05e6ccee9daa": "Salva chiave",
@@ -16929,7 +16929,7 @@
     },
     " con accesso alla dettatura per continuare."
   ],
-  "1d33877ef8ea3559": "Riprova a caricare la chiave API",
+  "1d33877ef8ea3559": "Riprova a caricare l’API Key",
   "ac17621b48da9bb1": [
     "Aggiorna ",
     {
@@ -16938,7 +16938,7 @@
     },
     " per usare la dettatura OpenRouter."
   ],
-  "d7acad5dde4c1d1b": "Ricerca di una chiave API…",
+  "d7acad5dde4c1d1b": "Ricerca di un’API Key…",
   "8257030da7a4ad4e": "Modello",
   "e3202f9db28aaf1c": [
     "Chiedi a un amministratore su ",
@@ -16946,10 +16946,10 @@
       "i": 1,
       "v": "v"
     },
-    " di aggiungere una chiave API."
+    " di aggiungere un’API Key."
   ],
   "797c0f3abc58176f": [
-    "Usa la chiave API salvata su ",
+    "Usa l’API Key salvata su ",
     {
       "i": 1,
       "v": "v"
@@ -17506,7 +17506,7 @@
   ],
   "093313bf5d058a1a": ["Accesso effettuato come ", ["account"], " con EXPO_TOKEN sul server."],
   "3c13e8661fe5ee4c": ["Accesso effettuato come ", ["account"], " con il login eas del server."],
-  "5f6aaaac8ca19fe2": "Inserisci un riferimento secret valido.",
+  "5f6aaaac8ca19fe2": "Inserisci un riferimento valido a un secret.",
   "4bf2add612400e42": "Comando",
   "8dc285159861f5c6": "Cartella di configurazione",
   "754cfe546c4ca89f": "Cartella dell’account",
@@ -18377,12 +18377,12 @@
   "f119b08bc6441449": "Usa un client registrato con il server, per server come quelli di Google che non consentono a T3 Code di registrarne uno.",
   "86e96d05466345ab": "T3 Code registra automaticamente un client quando il server accede con OAuth e lo consente.",
   "43c1f0f9ff920a00": "ID client",
-  "c684ff9c409fc8c0": "Segreto client",
+  "c684ff9c409fc8c0": "Client secret",
   "2645be659a9140fb": "Emittente, se diverso da quello del server",
   "7cdd2d273988c65d": "Endpoint token, se non si trova all'indirizzo dell'emittente",
   "ef9d2fa913e924e7": "Questo server MCP non esiste più.",
   "27b44316eab62b46": "Aggiungi server",
-  "5528dc2da8d80128": "Segreto",
+  "5528dc2da8d80128": "Secret",
   "cf6dd5eb5d624b4b": "Microfoni, preferiti per primi",
   "77ed3a8ee4c895f3": ["Sposta ", ["name"], " su"],
   "efea9381e4240de0": ["Sposta ", ["name"], " giù"],
@@ -18733,14 +18733,14 @@
   "e02e5f476042e71b": ["Cancella ", ["field"]],
   "0cb6a967590dccb3": ["Nome variabile d'ambiente ", ["number"]],
   "8b7c490563b1d818": ["Rimuovi variabile d'ambiente ", ["name"]],
-  "3ee966dd3c55a8f6": "Valori impostati a ogni avvio del provider, ad esempio una chiave API o un URL di base.",
+  "3ee966dd3c55a8f6": "Valori impostati a ogni avvio del provider, ad esempio un’API Key o un URL di base.",
   "809c4cb33e21de85": "Le modifiche alle altre variabili verranno salvate quando correggerai quella evidenziata.",
-  "834ec34e71d9b2f0": "Per rinominare un segreto salvato o convertirlo in testo in chiaro, inserisci di nuovo il suo valore.",
+  "834ec34e71d9b2f0": "Per rinominare un secret salvato o convertirlo in testo in chiaro, inserisci di nuovo il suo valore.",
   "09f4b6575da2ea05": ["Comando di installazione di ", ["provider"], " copiato"],
   "cf7fe486f775ae12": ["Contrassegna la variabile d'ambiente ", ["name"], " come sensibile"],
-  "bd350795fa7f2f34": "Salvato come segreto. Inserisci un nuovo valore per convertirlo in testo in chiaro.",
-  "7e54983ce1c17e0d": "Segreto. Fai clic per convertirlo in testo in chiaro sempre visibile.",
-  "bb823fe6d2d64edb": "Testo in chiaro. Fai clic per convertirlo in un segreto che verrà nascosto dopo il salvataggio.",
+  "bd350795fa7f2f34": "Salvato come secret. Inserisci un nuovo valore per convertirlo in testo in chiaro.",
+  "7e54983ce1c17e0d": "Secret. Fai clic per convertirlo in testo in chiaro sempre visibile.",
+  "bb823fe6d2d64edb": "Testo in chiaro. Fai clic per convertirlo in un secret che verrà nascosto dopo il salvataggio.",
   "f8104fd35fd5272a": "valore",
   "448ccd6e59d4ea70": ["Valore variabile d'ambiente ", ["number"]],
   "4bdc66353acfe160": "Progetto",
@@ -18873,11 +18873,11 @@
   "6cc2a57cc714f6f8": "Solo se il server lo richiede.",
   "f32851a69a452712": "Argomenti aggiuntivi per pi --mode rpc.",
   "2a89ab4eaa034e67": "Richiede Kiro Pro o un piano superiore.",
-  "bf39449557e29fba": "Usa chiave API",
+  "bf39449557e29fba": "Usa API Key",
   "75b9361eaba00ded": "Usa token GitHub",
-  "cb8834b40a574ab5": "Accedi o usa una chiave API.",
+  "cb8834b40a574ab5": "Accedi o usa un’API Key.",
   "54962e426f6186ef": "Accedi o usa un token GitHub.",
-  "7564fa8f97d6c805": "Incolla chiave API",
+  "7564fa8f97d6c805": "Incolla API Key",
   "613ae4d89c5c78fe": "Token GitHub",
   "4a43e60d3c993ac6": "Incolla token",
   "5de5b5e2925cbf52": "Limitato a un repository, progetto o workspace. Crealo nelle impostazioni Bitbucket di quell'elemento.",
@@ -18894,7 +18894,7 @@
   "25692f9f3c0e85da": "Predefinito del registro",
   "961b28144c57c466": "Mai",
   "03061f8b23d9e122": "Account Google",
-  "acb057fb20f6832a": "Chiave API Gemini",
+  "acb057fb20f6832a": "API Key Gemini",
   "100e50358fc96dc1": "Comando locale",
   "3c7a5cdba2f0ac13": "Nome o percorso completo del programma da eseguire.",
   "04e7b762ed2c5c71": "Dove Codex salva impostazioni, dati di accesso e sessioni. Imposta CODEX_HOME.",
@@ -18904,7 +18904,7 @@
   "fd8cd77752d4afdb": "Argomenti aggiuntivi per claude.",
   "132f8e552eb8d55f": "Da 100.000 a 1.000.000 di token.",
   "ac60d03ec5c82a45": "Per i thread inattivi con oltre 200.000 token.",
-  "2467f0a5748bffe2": "Con la chiave API e Agent Platform paghi in base all’utilizzo.",
+  "2467f0a5748bffe2": "Con l’API Key e Agent Platform paghi in base all’utilizzo.",
   "ff96bb4d949b8f78": "Chiave Gemini o Vertex AI Express.",
   "945b72d3ecaa2705": "Inserisci l’ID del progetto, non il nome.",
   "179f379d4573d10f": "es. dsh",
@@ -19454,8 +19454,8 @@
   "541e21fa1e96b792": "L'attività pianificata è incompleta",
   "e27927a14d0cbb8a": "Aggiungi titolo, prompt, progetto e modello.",
   "a401b88ac0ef40f3": "Filtro non valido",
-  "c41d78e668dd462a": "Il segreto di firma è obbligatorio",
-  "7d244941d6f1de30": "Inserisci l'header della firma e il segreto.",
+  "c41d78e668dd462a": "Il secret di firma è obbligatorio",
+  "7d244941d6f1de30": "Inserisci l'header della firma e il secret.",
   "4f24fa4f183c947d": "Intervallo non valido",
   "20ff7cde5d7004c3": "Inserisci un intervallo di almeno un minuto.",
   "5e234c337a1af33b": "«Una volta» non è disponibile qui",
@@ -19500,9 +19500,9 @@
   "9db33b41d0c1c895": "Header",
   "4d1ce2c25d0cde77": "Prefisso",
   "cfee91ca237c457d": "Codifica",
-  "d8506254b2ca66a2": "Segreto",
+  "d8506254b2ca66a2": "Secret",
   "0f9749e966e8230f": "Invariato",
-  "b0ffaf688e9721b9": "Segreto condiviso",
+  "b0ffaf688e9721b9": "Secret condiviso",
   "62d0df8d35434fb6": "Giorni di esecuzione",
   "637537952d2b1f0a": [
     [
@@ -19581,7 +19581,7 @@
   "e3e4e4e98806b070": "Inserisci un valore.",
   "7b421fa00833aeca": "Inserisci un nome.",
   "ee817488b5716bc0": "Inserisci l'account 1Password.",
-  "75302d75e5939d6a": "Esiste già un provider di segreti con questo nome.",
+  "75302d75e5939d6a": "Esiste già un provider di secret con questo nome.",
   "96f46fc6fb6f61f4": ["Modifica ", ["label"]],
   "a6163bffd6001d73": "Aggiungi un provider 1Password",
   "bb3d45845cb2f870": "Personale",
@@ -19598,19 +19598,19 @@
   "c3d6c8494c7d4b8f": "L'abbreviazione dell'account, l'indirizzo di accesso senza https:// o l'ID mostrato da op account list.",
   "455cb08bf8dff9c6": "Valore",
   "d80eb0fbe8db13df": ["Origine ", ["label"]],
-  "b03271ecfb2fd66c": "Inserito qui. Fai clic per leggerlo da un provider di segreti.",
+  "b03271ecfb2fd66c": "Inserito qui. Fai clic per leggerlo da un provider di secret.",
   "a6ed0b95cb91fdfe": ["Letto da ", ["source"], ". Fai clic per modificare."],
   "d9f3b43b0caae8f3": "Impossibile raggiungere il server",
-  "5e1345a5470b935d": "Non puoi verificare i segreti in questo ambiente",
-  "caa8ec64b0e6c62c": "Verifica che il segreto si risolva",
-  "30450f0f299c8add": "Verifica del segreto in corso",
-  "924b88b8cbcda59c": "Segreto risolto",
+  "5e1345a5470b935d": "Non puoi verificare i secret in questo ambiente",
+  "caa8ec64b0e6c62c": "Verifica che il secret si risolva",
+  "30450f0f299c8add": "Verifica del secret in corso",
+  "924b88b8cbcda59c": "Secret risolto",
   "b9142ec18aebf60f": [["label"], " non riuscito: ", ["detail"]],
   "da2f9537da3bbaf5": [["label"], " risolto"],
   "efb19324bb4104ae": ["Riferimento ", ["label"]],
   "7b4a7b001b62dc5e": ["Verifica ", ["label"]],
   "5207923ffaa3ba45": ["Voce · ", ["provider"]],
-  "f4c41486b4a774b1": "Nessun provider di segreti configurato.",
+  "f4c41486b4a774b1": "Nessun provider di secret configurato.",
   "64f4418aeb64d5dc": "Aggiungi un account 1Password, quindi selezionalo come origine di una variabile del provider.",
   "89f807b5e63060fe": "Mostra o nascondi account",
   "c65abbd37077ac5b": ["Provider non supportato (", ["kind"], ")"],
@@ -19620,9 +19620,9 @@
       "i": 1,
       "v": "v"
     },
-    " per gestire i relativi provider di segreti."
+    " per gestire i relativi provider di secret."
   ],
-  "13d4f258e93f1dc1": "Connetti un ambiente per gestire i provider di segreti da cui leggono le variabili del provider.",
+  "13d4f258e93f1dc1": "Connetti un ambiente per gestire i provider di secret da cui leggono le variabili del provider.",
   "613ad09677b05c45": "Impostazione valida per l'intero ambiente. Seleziona Tutti i progetti per modificarla.",
   "086f5a6d6476d383": [
     "Rimuovere ",
@@ -19642,7 +19642,7 @@
       "i": 1,
       "v": "v"
     },
-    ". I segreti in sé rimangono invariati."
+    ". I secret in sé rimangono invariati."
   ],
   "e01682f8bd5db19f": [
     "Questi elementi leggono da ",
@@ -19650,7 +19650,7 @@
       "i": 1,
       "v": "v"
     },
-    " e verranno reimpostati. I segreti in sé rimangono invariati."
+    " e verranno reimpostati. I secret in sé rimangono invariati."
   ],
   "1c683ad0ce1116f0": "Consentito",
   "a7074e485249126d": "Non concesso",
@@ -21074,9 +21074,9 @@
   "61441afa6ae2c9e4": "Attiva",
   "c21ed74734e70117": ["Mostra ", ["provider"], " in Utilizzo"],
   "0faf99576edf98ea": "Aggiungi un generatore di testo",
-  "cb48e98d00817f82": "Scrive titoli di thread, messaggi di commit e altro testo breve senza avviare un agente di coding. La tua chiave API viene salvata su questo ambiente.",
+  "cb48e98d00817f82": "Scrive titoli di thread, messaggi di commit e altro testo breve senza avviare un agente di coding. La tua API Key viene salvata su questo ambiente.",
   "cb36fd455e309749": "Servizio",
-  "88f5cba93a760f4f": "Chiave API (facoltativa)",
+  "88f5cba93a760f4f": "API Key (facoltativa)",
   "ffbf921b3789f430": "es. Il mio modello locale",
   "bae6d4da2ef6cb25": [
     [
@@ -21594,7 +21594,7 @@
   "f20ee2c76af24213": "Inserisci l’indirizzo.",
   "c020430e7b7833a0": "Inserisci un URL http:// o https:// senza nome utente né password.",
   "d28936354d61e983": [["name"], " usa già questo URL."],
-  "caf9dab7c6bc4634": "Questo segreto è stato salvato per il vecchio URL. Scegline un altro oppure rimuovi questa fonte e aggiungila di nuovo.",
+  "caf9dab7c6bc4634": "Questo secret è stato salvato per il vecchio URL. Scegline un altro oppure rimuovi questa fonte e aggiungila di nuovo.",
   "c1146da2a8d51049": "Inserisci la chiave di gestione.",
   "6f9e1bc0ab328cd3": "Il token salvato non viene inviato a un nuovo URL. Se il nuovo URL lo richiede, inseriscilo di nuovo.",
   "4c78d6804746db58": "La chiave salvata non viene inviata a un nuovo URL. Inseriscila di nuovo.",
@@ -21947,7 +21947,7 @@
   "6d094f19f872ffda": "Strumenti",
   "d539069ef50b4453": "Controllo sorgente e issue",
   "e3c934558953f8ae": "Condivisione e accesso",
-  "cb42df13dee0dc91": "Segreti",
+  "cb42df13dee0dc91": "Secret",
   "bc8eac5a8919c85d": "Manutenzione",
   "65be55ab7a5695a0": "Labs",
   "b9048fe222bb7936": "Informazioni",
@@ -22099,11 +22099,11 @@
   "6cd876a197a18762": "Flash di cattura",
   "5984818f07f6decd": "Animazioni di cattura",
   "b4b040ea31e8cc1f": "Mostra in Utilizzo",
-  "f6457c64a3cc42bc": "agenti cli codex claude cursor grok fx kiro opencode github copilot antigravity google accedi esci installa abbonamento istanze autenticazione chiave api modelli configurazione eseguibile percorso cartella codex_home home separata endpoint argomenti variabili ambiente nome visualizzato colore personalizzato preferito nascosto compattazione automatica sessioni native importa riprendi",
+  "f6457c64a3cc42bc": "agenti cli codex claude cursor grok fx kiro opencode github copilot antigravity google accedi esci installa abbonamento istanze autenticazione API Key modelli configurazione eseguibile percorso cartella codex_home home separata endpoint argomenti variabili ambiente nome visualizzato colore personalizzato preferito nascosto compattazione automatica sessioni native importa riprendi",
   "6979c1e59fade2f9": "Fonti dei dati di utilizzo",
   "a1a6a5996a7a0957": "utilizzo provider CLIProxyAPI CLI proxy hub HTTP quota abbonamento limiti chiave gestione token bearer aggiungi modifica rimuovi",
   "9064800223f7e641": "Generatori di testo",
-  "4789486105d5b4aa": "modello api chiave api openai openrouter anthropic ollama lm studio endpoint personalizzato base url titoli thread messaggi commit",
+  "4789486105d5b4aa": "modello api API Key openai openrouter anthropic ollama lm studio endpoint personalizzato base url titoli thread messaggi commit",
   "ba742ef27be1950e": "Intervallo controllo stato",
   "17705d2a5c2f4986": "aggiorna disponibilità versioni stato auth modelli controlli background secondi disattivato",
   "d0a704131bf21945": "strumenti server mcp aggiungi modifica rimuovi accedi disconnetti oauth gateway connettore token revoca",
@@ -22128,7 +22128,7 @@
   "c20dc0afc7217fec": "pull automatico branch predefinito checkout corrente fast forward upstream",
   "28245cf117e2dba3": "Metodo di merge predefinito",
   "05687ad16a38bd2d": "pull request merge squash rebase ultimo selezionato",
-  "8741aa00df2aae1a": "linear jira issue tracker team chiave api connetti associa progetto",
+  "8741aa00df2aae1a": "linear jira issue tracker team API Key connetti associa progetto",
   "c3b53d05717c10dd": "Controllo sorgente",
   "21eb8942d936fa12": "Intervallo di fetch Git",
   "ae890328c0aa7f00": "aggiornamento automatico branch remoti background credenziali chiavi sicurezza secondi disattivato",
@@ -22164,9 +22164,9 @@
   "4bfcc5874edbfbc4": "Bilanciamento del carico",
   "71d313d6073a3f20": "automatico macchina ambiente risorse cpu memoria capacità preferenza peso progetti condivisi",
   "27c0cd860622936f": "Condivisione Pull Request",
-  "f820aa6f07a35735": "Provider di segreti",
-  "59dec694d3e79544": "1password cassaforte credenziali chiave api",
-  "1530004d22f67c92": "Aggiungi provider di segreti",
+  "f820aa6f07a35735": "Provider di secret",
+  "59dec694d3e79544": "1password cassaforte credenziali API Key",
+  "1530004d22f67c92": "Aggiungi provider di secret",
   "f1d6eafab620f7a8": "nuova cassaforte 1password op cli account",
   "3ef2f40a87c9dfca": "Thread archiviati",
   "bdf0ae3b21ae39bf": "ripristina riapri cronologia eliminati progetti",
@@ -25148,7 +25148,7 @@
   "efe494823426a7f9": "Accedi di nuovo",
   "fa06965dfd9ea0d0": "Accedi con OpenRouter",
   "afbadb4e8f9cf280": "Completa l'accesso su OpenRouter, poi torna qui.",
-  "394673f8222519ae": "oppure incolla una chiave API",
+  "394673f8222519ae": "oppure incolla un’API Key",
   "06b1ecea7b15828d": ["Leggere le risposte ad alta voce con ", ["name"], "?"],
   "bee4ec4cd3cfddf7": "Aggiornando la chiave la lettura ad alta voce resta attiva.",
   "d714166664a03cf0": [
@@ -25186,7 +25186,7 @@
         "v": "v"
       }
     },
-    ", che utilizza la propria chiave API. La chiave è condivisa con la dettatura."
+    ", che utilizza la propria API Key. La chiave è condivisa con la dettatura."
   ],
   "82c3fa468dc6423c": [
     "Connettiti a ",
@@ -25196,7 +25196,7 @@
     },
     " per continuare."
   ],
-  "b0900f4938210634": "Chiave API",
+  "b0900f4938210634": "API Key",
   "d36051f565e7adbe": "Impossibile scaricare il modello. Controlla la connessione dell'ambiente e lo spazio su disco.",
   "0a75e07822f0a9dc": "Impossibile cambiare il modello. Riprova.",
   "71c234bec79ffadf": "Sincronizzazione parole",
@@ -25212,12 +25212,12 @@
   "261386581f512a13": "Provider vocale",
   "9ed2e7d282523c0e": [
     ["environment"],
-    " non ha una chiave API ",
+    " non ha un’API Key ",
     ["company"],
     ". Aggiungine una con il pulsante chiave."
   ],
   "effc8d20d853fff8": [
-    "Questo ambiente non ha una chiave API ",
+    "Questo ambiente non ha un’API Key ",
     ["company"],
     ". Aggiungine una con il pulsante chiave."
   ],
@@ -25998,12 +25998,12 @@
     ["environment"],
     ". Potrebbero appartenere a un account diverso da ",
     ["email"],
-    " o essere una chiave API. Dopo il passaggio verifica l’account e accedi se necessario."
+    " o essere un’API Key. Dopo il passaggio verifica l’account e accedi se necessario."
   ],
   "bae809ffe29d4294": [
     "Codex userà le credenziali della CLI di Codex su ",
     ["environment"],
-    ". Potrebbero appartenere a un altro account o essere una chiave API. Dopo il passaggio verifica l’account e accedi se necessario."
+    ". Potrebbero appartenere a un altro account o essere un’API Key. Dopo il passaggio verifica l’account e accedi se necessario."
   ],
   "75d24dfc61fcfbae": "Puoi tornare alla modalità precedente da questa pagina.",
   "2da3572558e5c856": "Cambia",
