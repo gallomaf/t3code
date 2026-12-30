@@ -8,6 +8,7 @@ const LANGUAGE_NAMES: Readonly<
   de: { native: "Deutsch", english: "German" },
   es: { native: "Español", english: "Spanish" },
   fr: { native: "Français", english: "French" },
+  it: { native: "Italiano", english: "Italian" },
   ja: { native: "日本語", english: "Japanese" },
   ko: { native: "한국어", english: "Korean" },
   pl: { native: "Polski", english: "Polish" },
