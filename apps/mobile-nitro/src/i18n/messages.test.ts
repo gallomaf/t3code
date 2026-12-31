@@ -29,6 +29,12 @@ describe("mobile-nitro i18n (GT v12)", () => {
     ).toBe("Open merge request");
   });
 
+  it("loads Italian from the device language and keeps regional formats", async () => {
+    await applyLanguage("system", ["it-CH"]);
+    expect(currentFormattingLocale()).toBe("it-CH");
+    expect(m(msg("Cancel"))).toBe("Annulla");
+  });
+
   it("switches to a non-English catalog and resolves both plain and templated messages", async () => {
     await applyLanguage("system", ["de-AT"]);
     expect(currentFormattingLocale()).toBe("de-AT");
@@ -48,7 +54,7 @@ describe("mobile-nitro i18n (GT v12)", () => {
     );
   });
 
-  it.each(["de", "fr", "ja", "ko", "pl", "pt-BR", "ru", "sv", "zh"])(
+  it.each(["de", "fr", "it", "ja", "ko", "pl", "pt-BR", "ru", "sv", "zh"])(
     "shows an empty license search in %s",
     async (language) => {
       await applyLanguage(language, []);
